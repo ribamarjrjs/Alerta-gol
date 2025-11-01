@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alerta de Gol 🔥</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__title">
+      <span class="header__icon">⚽</span>
+      <div>
+        <h1>Alerta de Gol</h1>
+        <p class="header__subtitle">Monitoramento em tempo real das partidas quentes</p>
+      </div>
+    </div>
+    <div class="header__meta">
+      <span class="pill" id="lastUpdate">Atualizando…</span>
+      <span class="pill pill--secondary" id="matchCount">0 jogos</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <header class="panel__header">
+        <div>
+          <h2>Partidas em destaque</h2>
+          <p class="panel__description">Ordenadas por índice de pressão ofensiva</p>
+        </div>
+        <button id="refreshButton" class="btn btn--ghost" type="button">Atualizar agora</button>
+      </header>
+
+      <div class="table-wrapper">
+        <table id="tabela" class="table">
+          <thead>
+            <tr>
+              <th>Partida</th>
+              <th>Placar</th>
+              <th>Tempo</th>
+              <th>Pressão</th>
+              <th>Ataques (C/F)</th>
+              <th>Chutes no Alvo (C/F)</th>
+              <th>Posse (%)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>&copy; <span id="currentYear"></span> Alerta de Gol. Dados Sofascore.</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
